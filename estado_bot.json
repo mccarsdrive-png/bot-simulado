@@ -1,10 +1,10 @@
 {
   "equity": 50.0,
   "pos": null,
-  "ultima_vela": "2026-12-27T16:00:00",
-  "dia_ref": "2026-12-27",
+  "ultima_vela": "2026-12-28T00:00:00",
+  "dia_ref": "2026-12-28",
   "eq_dia": 50.0,
-  "sem_ref": "2026-52",
+  "sem_ref": "2026-53",
   "eq_sem": 50.0,
   "senal_avisada": null
 }
